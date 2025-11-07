@@ -41,7 +41,7 @@ function addMessageToUI(isOwnMessage,data){
         <li class="${isOwnMessage ? "message-right" : "message-left"}">
              <p class="message">
                 ${data.message}
-                <span>${data.name}* ${moment(data.dateTime).format('DD-MMM h:mm a')}</span>
+                <span>${data.name} • ${moment(data.dateTime).format('DD-MMM h:mm a')}</span>
             </p>
         </li>
     `
